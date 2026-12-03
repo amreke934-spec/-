@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Test Forge</string>
+    <string name="welcome_badge">DARK STUDIO</string>
+    <string name="welcome_title">مرحباً بك في Test Forge</string>
+    <string name="welcome_subtitle">بيئة اختبار سريعة ومرتبة بواجهة داكنة أنيقة للتجربة الفورية.</string>
+    <string name="counter_label">العداد الرقمي</string>
+    <string name="counter_hint">اضغط على الزر لتغيير القيمة</string>
+    <string name="increment_button">زيادة العداد (+1)</string>
+    <string name="reset_button">تصفير</string>
+    <string name="confirm_button">إرسال تأكيد</string>
+    <string name="confirm_message">تم التأكيد بنجاح! القيمة الحالية: %1$d</string>
+    <string name="banner_content_description">شعار Test Forge الداكن</string>
+    <string name="anvil_icon_description">أيقونة Test Forge</string>
+</resources>

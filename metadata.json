@@ -1,0 +1,6 @@
+{
+  "name": "Test Forge",
+  "description": "A clean dark-mode Android app featuring a welcome card, interactive counter, and confirmation message.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
